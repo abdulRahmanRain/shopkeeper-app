@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689209778853",
+    "project_id": "shopkeeper-2badb",
+    "storage_bucket": "shopkeeper-2badb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689209778853:android:1371f8f5689daa4fd8234c",
+        "android_client_info": {
+          "package_name": "com.example.shopkeeper"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE5DRbNdX43ij05yOhOoP4Dfi2G9hCU1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
